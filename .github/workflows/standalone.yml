@@ -16,8 +16,8 @@ jobs:
   deploy:
     env:
       CONFIGNAME: 'sandbox'
-      STAGE: 'cfideasandbox'
-      DOMAIN_PREFIX: 'cfideasandbox'
+      STAGE: 'pipeline-upgrade'
+      DOMAIN_PREFIX: 'pipelineupgrade'
     environment: dea-sandbox
     defaults:
       run:
